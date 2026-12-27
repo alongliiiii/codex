@@ -1,0 +1,22 @@
+# 系统与编辑器
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+
+# 临时与构建中间产物
+*.tmp
+*.log
+build.html
+*.aux
+*.out
+*.toc
+
+# 依赖
+node_modules/
+.venv/
+
+# 大体积成片（建议放网盘或 Git LFS）
+04-成片/*.mp4
+04-成片/*.mov
+04-成片/*.wav
